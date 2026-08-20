@@ -13,7 +13,7 @@ img2charset -i <input> [-o <output>]
  
 `img2charset` converts a spritesheet or image in bitmap format to a NES character rom. Very simple algoritm with a best effort result.
  
- 
+ The utility contain very few guards and assume that the input is correct. E.g. for a spritesheet the sprites should be arranged i 8x8 tiles.
 ## Options
  
 | Option | Description |
