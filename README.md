@@ -25,3 +25,6 @@ img2charset -i <input> [-o <output>]
 ## Examples
 
 `img2charset -i sheet_version4.png -o sprites.chr `
+
+## A note on AI. 
+This program is created without the use of AI, however the README.md is written by AI
